@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T15:40:01Z",
- "checked": "2026-12-03T15:40:01Z",
+ "updated": "2026-12-04T08:52:51Z",
+ "checked": "2026-12-04T08:52:51Z",
  "source": "Google Sheet (GOOGLEFINANCE)",
  "prices": {
   "VFIAX": {
-   "price": 684.23,
-   "changePct": -0.03
+   "price": 684.71,
+   "changePct": 0.07
   }
  }
 }
